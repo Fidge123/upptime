@@ -7,6 +7,39 @@ sites:
     url: https://nfl-tippspiel.de
   - name: Resume
     url: https://flori-richter.de
+  # The main server (github.com/Fidge123/nix): one site per health URL, which its deploy checks.
+  - name: Authelia
+    url: https://auth.new.flori-richter.de/api/health
+  - name: Excalidraw
+    url: https://draw.new.flori-richter.de/robots.txt
+  - name: Forgejo
+    url: https://git.new.flori-richter.de/api/healthz
+  - name: IT Tools
+    url: https://tools.new.flori-richter.de/robots.txt
+  - name: Mealie
+    url: https://mealie.new.flori-richter.de/api/app/about
+  - name: Miniflux
+    url: https://rss.new.flori-richter.de/healthcheck
+  - name: Nextcloud
+    url: https://cloud.new.flori-richter.de/status.php
+  - name: Paperless
+    url: https://paperless.new.flori-richter.de/accounts/login/
+  - name: Rallly
+    url: https://rallly.new.flori-richter.de/api/status
+  - name: Spliit
+    url: https://spliit.new.flori-richter.de/api/health/readiness
+  - name: TREK
+    url: https://trek.new.flori-richter.de/api/health/ready
+  - name: Umami
+    url: https://analytics.new.flori-richter.de/api/heartbeat
+  - name: SSH
+    check: tcp-ping
+    url: git.new.flori-richter.de
+    port: 22
+  - name: Forgejo SSH
+    check: tcp-ping
+    url: git.new.flori-richter.de
+    port: 2222
 
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
